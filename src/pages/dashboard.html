@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | FT</title>
+    <link rel="stylesheet" href="/src/style/style.css">
+    <link rel="stylesheet" href="/src/style/page.css">
+    <link rel="apple-touch-icon" sizes="180x180" href="../favicons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../favicons/favicon-16x16.png">
+    <link rel="manifest" href="../favicons/site.webmanifest">
+</head>
+
+<body>
+    <div class="loader">
+        <img src="/src/icons/Loader.svg" alt="Loading...">
+    </div>
+    <div class="container">
+        <header>
+            <div class="logo">
+                FT | Dashboard
+            </div>
+
+            <div class="user">
+                <span class="header-user-name">
+                    XXXXX XXXXXXXX
+                </span>
+
+                <div class="user__label-photo">
+                    <img src="/src/icons/Profile.svg" alt="USER">
+                </div>
+            </div>
+        </header>
+        <div class="root">
+            <nav class="sidebar" id="sidebar-nav">
+
+            </nav>
+
+            <main>
+                <div class="main__wrapper">
+                    <div class="main__content">
+                            <div class="dashboard-grid">
+                                <div class="card" id="photoCard">
+                                    <div class="icon">
+                                        <img src="../icons/Galery.svg" alt="Photo">
+                                    </div>
+                                    <div class="count" id="photoCount">0</div>
+                                    <div class="label">Photos</div>
+                                </div>
+                                <div class="card" id="productCard">
+                                    <div class="icon">
+                                        <img src="../icons/Product.svg" alt="Product">
+                                    </div>
+                                    <div class="count" id="productCount">0</div>
+                                    <div class="label">Products</div>
+                                </div>
+                                <div class="card" id="orderCard">
+                                    <div class="icon">
+                                        <img src="../icons/Orders.svg" alt="Orders">
+                                    </div>
+                                    <div class="count" id="orderCount">0</div>
+                                    <div class="label">Orders</div>
+                                </div>
+                                <div class="card" id="clientCard">
+                                    <div class="icon">
+                                        <img src="../icons/Clients.svg" alt="Clients">
+                                    </div>
+                                    <div class="count" id="clientCount">0</div>
+                                    <div class="label">Clients</div>
+                                </div>
+                                <div class="card" id="commentCard">
+                                    <div class="icon">
+                                        <img src="../icons/Comments.svg" alt="Comments">
+                                    </div>
+                                    <div class="count" id="commentCount">0</div>
+                                    <div class="label">Comments</div>
+                                </div>
+                                <div class="card" id="moderatorCard">
+                                    <div class="icon">
+                                        <img src="../icons/Moderators.svg" alt="Moder">
+                                    </div>
+                                    <div class="count" id="moderatorCount">0</div>
+                                    <div class="label">Moderators</div>
+                                </div>
+                            </div>
+                        </div>
+            </main>
+        </div>
+    </div>
+<script type="module" src="../script/dashboard.js"></script>
+</body>
+
+</html>

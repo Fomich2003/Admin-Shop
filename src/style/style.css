@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+:root {
+    --gray: #313131;
+    --dark: #252525;
+    --accent: #00ffb2;
+    --litedark: #444444;
+    --black: black;
+    --white: rgb(213, 213, 213);
+    --red: red;
+    --black50: rgba(0, 0, 0, 0.50);
+    --whitegray: #bebdbd;
+}
+
+body {
+    height: 100vh;
+    height: 100dvh;
+    overflow: hidden;
+    width: 100vw;
+    background: var(--dark);
+}
+
+.container {
+    max-width: 1600px;
+    padding: 15px;
+    margin: 0 auto;
+    background: var(--gray);
+    height: 100vh;
+    height: 100dvh;
+}
+
+.input {
+    display: block;
+    height: 42px;
+    padding: 0 10px;
+    font-size: 16px;
+    border-radius: 10px;
+    border: none;
+    width: 100%;
+    max-width: 440px;
+}
+
+.input:focus {
+    border: none;
+    outline: none;
+    box-shadow: 0 0px 10px var(--accent);
+}
+
+.btn {
+    display: block;
+    height: 42px;
+    padding: 0 10px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    background: var(--accent);
+    transition: all 0.2s;
+    width: 100%;
+    max-width: 600px;
+}
+
+.btn-red {
+    background: var(--red);
+}
+
+.btn-180 {
+    max-width: 180px;
+}
+
+.btn:hover {
+    box-shadow: 0 0px 4px var(--accent);
+    transform: translateY(-2px);
+}
+
+.btn-red:hover {
+    box-shadow: 0 0px 4px var(--red);
+    transform: translateY(-2px);
+}
+
+.loader {
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 99999;
+    background: var(--dark);
+}
+
+.notify-box {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 5px 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    height: 40px;
+    width: 100%;
+    max-width: 200px;
+    text-align: center;
+    font-size: 14px;
+    overflow: hidden;
+    background: var(--accent);
+    animation: notify 3.5s linear forwards;
+}
+
+.logout-btn {
+    display: block;
+    margin-top: auto;
+    cursor: pointer;
+}
+
+
+@keyframes notify {
+    0% {
+        bottom: -100px;
+    }
+
+    20% {
+        bottom: 20px;
+    }
+
+    80% {
+        bottom: 20px;
+    }
+
+    100% {
+        bottom: -100px;
+    }
+}
+
+.notify-box span {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: var(--red);
+}
